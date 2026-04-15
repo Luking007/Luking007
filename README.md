@@ -13,7 +13,7 @@
 | Project | Tools | Description |
 |---------|-------|-------------|
 | [Nigerian Aviation Dashboard](link-to-repo) | Excel | 6,400+ flight records — OTP, load factor, revenue analysis |
-| [Sales Data Analysis](link-to-repo) | Excel | TS Academy capstone project |
+| [Sales Data Analysis](https://github.com/Luking007/excel-sales-analysis-ts-academy) | Excel | TS Academy capstone project |
 | Power BI Aviation Dashboard *(coming soon)* | Power BI | — |
 | SQL Airline Queries *(coming soon)* | SQL Server | — |
 
