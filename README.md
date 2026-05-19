@@ -10,20 +10,14 @@
 
 ## Portfolio Projects
 
-| Project | Tools | Description |
-|---------|-------|-------------|
-| [Nigerian Aviation Dashboard](https://github.com/Luking007/nigerian-aviation-analytics) | Excel | 6,400+ flight records — OTP, load factor, revenue analysis |
-| [Sales Data Analysis](https://github.com/Luking007/excel-sales-analysis-ts-academy) | Excel | TS Academy capstone project |
-| Project | Tools | Link |
-|---------|-------|------|
-| Nigerian Aviation Dashboard | Excel | [View](https://github.com/Luking007/nigerian-aviation-analytics) |
-| Sales Analysis | Excel | [View](https://github.com/Luking007/excel-sales-analysis-ts-academy) |
-| Aviation Operations Dashboard | Power BI | [View](https://github.com/Luking007/aviation-powerbi-dashboard) |
-| Sales Performance Dashboard | Power BI | [View](https://github.com/Luking007/sales-powerbi-dashboard-tsacademy) |
-| SQL Airline Queries | SQL Server | Coming
-| SQL Airline Queries *(coming soon)* | SQL Server | — |
-
----
+| Project | Tools | Description | Link |
+|---------|-------|-------------|------|
+| Nigerian Aviation Dashboard | Excel | 6,400+ flight records — OTP, load factor, revenue | [View](https://github.com/Luking007/nigerian-aviation-analytics) |
+| Sales Analysis | Excel | TS Academy sales project | [View](https://github.com/Luking007/excel-sales-analysis-ts-academy) |
+| Aviation Operations Dashboard | Power BI | Dark theme, star schema, 6 charts | [View](https://github.com/Luking007/aviation-powerbi-dashboard) |
+| Sales Performance Dashboard | Power BI | TS Academy Power BI project | [View](https://github.com/Luking007/sales-powerbi-dashboard-tsacademy) |
+| Logistics Operations Capstone | Power BI | 15 tables, 500K rows, 4 pages | [View](https://github.com/Luking007/logistics-analytics-capstone) |
+| SQL Airline Queries | SQL Server | Coming soon | — |
 
 ## Skills
 Excel · Power BI · SQL · n8n · Data Visualization · Aviation Operations
